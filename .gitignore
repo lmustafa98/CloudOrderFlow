@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.db
+*.zip

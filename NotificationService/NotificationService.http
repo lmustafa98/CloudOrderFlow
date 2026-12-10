@@ -1,0 +1,9 @@
+@host = http://localhost:5003
+
+POST {{host}}/api/notifications
+Content-Type: application/json
+
+{
+  "recipient": "Demo Customer",
+  "message": "Your demo order was confirmed."
+}

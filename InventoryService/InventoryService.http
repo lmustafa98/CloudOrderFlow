@@ -1,0 +1,4 @@
+@host = http://localhost:5002
+
+GET {{host}}/api/inventory/products
+Accept: application/json

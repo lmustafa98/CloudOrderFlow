@@ -1,0 +1,10 @@
+@host = http://localhost:5001
+
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{
+  "customerName": "Demo Customer",
+  "productId": 1,
+  "quantity": 2
+}
